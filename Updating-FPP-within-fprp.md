@@ -1,4 +1,4 @@
-This is a wiki page for the main developer of DarkRP. He will keep FPP up to date.
+This is a wiki page for the main developer of fprp. He will keep FPP up to date.
 
 First add the remote
 ```
